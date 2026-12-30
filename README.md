@@ -1,5 +1,7 @@
 # PHP / MariaDB Inventory Adjustment Demo
 
+**FAKT technical portfolio:** [View the company website demonstration page](https://faktimpexinc.com/phpcode/)
+
 A small, framework-free PHP example prepared with AI assistance for review as a coding sample. It is a newly created, standalone demonstration, not production code or a past client project. All example product and transaction data is fictional. It contains no business records, credentials, external integrations, or private source code.
 
 ## What it demonstrates
